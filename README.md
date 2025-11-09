@@ -1,33 +1,13 @@
-# Project Starter Template
+# Dating Nuggets
 
-This repository serves as a **starter template** for full-stack TypeScript projects using a monorepo structure with `pnpm` workspaces.
+Dating Nuggets is like Steam Achievements… but for your love life! 💖  
 
-It includes **both frontend and backend setups** with standard tooling and best practices out of the box.
+Users can check romantic “nuggets” and see how many others have experienced the same.  
+A fun way to collect, laugh at, and relate to the little moments of dating.
 
-## Monorepo
+## Coming soon
 
-- Workspace structure with `apps/frontend` and `apps/backend`
-- Centralized dependency management using `pnpm`
+- Add and view nuggets
+- Count how many people lived the same experience
 
-## Backend
-
-- Node.js + TypeScript
-- `ts-node-dev` for development server
-- `Vitest` for unit testing and coverage
-- Linting with `Biome`
-- Type checking with `tsc`
-
-## Frontend
-
-- Vite + React + TypeScript
-- `Vitest` for unit testing
-- Linting with `Biome`
-- Type checking with `tsc`
-- Development server with hot reload
-
-## Developer Experience
-
-- Pre-configured **Git hooks** for linting/staging
-- Scripts for building, testing, linting, and type-checking
-- CI-ready: lint, type-check, build, and test jobs
-- Easy code coverage reporting with `Vitest`
+Stay tuned!
